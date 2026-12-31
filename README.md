@@ -13,6 +13,7 @@ excel/
 │
 ├── README.md
 ├── class_notes.pdf
+├── conditional_formatting.xlsx
 ├── pivot_tables.xlsx
 └── samplesuperstore.xlsx
 ```
@@ -22,7 +23,15 @@ excel/
 ### 1. Class Notes – `class_notes.pdf`
 Contains notes and learning materials covering Excel concepts and functions studied during training.
 
-### 2. Pivot Tables Task – `pivot_tables.xlsx`
+### 2. Conditional Formatting Task - 'conditional_formatting.xlsx'
+Contains practical exercises on applying conditional formatting in Power BI to highlight important data, identify trends, and improve report readability using visual cues such as colors and formatting rules.
+Concepts covered:
+- Applying conditional formatting to tables and matrix visuals.
+- Using color scales and data bars.
+- Highlighting values based on conditions.
+- Improving data visualization and report presentation.
+
+### 3. Pivot Tables Task – `pivot_tables.xlsx`
 Contains practical exercises on Excel Pivot Tables, including:
 - Creating Pivot Tables.
 - Summarizing and analyzing datasets.
@@ -30,7 +39,7 @@ Contains practical exercises on Excel Pivot Tables, including:
 - Analyzing sales information.
 - Generating meaningful insights from data.
 
-### 3. Sample Superstore Dataset – `samplesuperstore.xlsx`
+### 4. Sample Superstore Dataset – `samplesuperstore.xlsx`
 A sample retail sales dataset used for practicing Excel data analysis.
 
 ## 🛠️ Tools Used
@@ -40,6 +49,7 @@ A sample retail sales dataset used for practicing Excel data analysis.
 - Data Summarization
 - Data Analysis
 - Spreadsheet Management
+- Conditional Formatting
 
 ## 🎯 Learning Objectives
 
